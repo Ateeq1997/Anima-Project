@@ -1,0 +1,1 @@
+export { FAQFooterSection } from "./FAQFooterSection";
